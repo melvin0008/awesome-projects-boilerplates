@@ -64,6 +64,7 @@ Curated list of boilerplates and templates to enhance productivity.
     - [Node-Express-Mongoose Boilerplate](https://github.com/hagopj13/node-express-mongoose-boilerplate) - A boilerplate for building production-ready RESTful APIs using Node.js, Express, and Mongoose.
     - [Handlebars-Express Boilerplate](https://github.com/MohamedMoustafaNUIG/NodeExpressHbsScaffold) - JS web app boilerplate with Express and the handlebars view engine setup.
 
+    * [Zelo](https://github.com/JinPen-G/Zelo) - TypeScript SaaS foundation using NestJS and React, with tenant authentication, RBAC, subscriptions, a shared admin shell, and pluggable business Cores.
 - [AngularJS](#angular-js)
     - [ng-boilerplate](https://github.com/ngbp/ngbp) An opinionated kickstarter for AngularJS projects.
     - [Yeoman Angular Generator](https://github.com/yeoman/generator-angular)
