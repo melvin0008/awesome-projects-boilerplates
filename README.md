@@ -103,6 +103,7 @@ Curated list of boilerplates and templates to enhance productivity.
 ## Hybrid Mobile App Frameworks
 
 - [Angular Gulp Ionic Boilerplate](https://github.com/MaximAbramchuck/angular-gulp-ionic-boilerplate) Ionic framework boilerplate for writing apps using Gulp and EcmaScript6.
+- [Supastack](https://supastack.dev) - AI SaaS starter kit for Next.js / TanStack Start web, Expo iOS/Android mobile, and Tauri desktop with auth, multi-provider billing, and AI agents.
 
 
 ## Microservices
